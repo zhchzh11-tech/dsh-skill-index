@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T23:36:41.209Z",
+  "generatedAt": "2026-12-24T23:18:33.188Z",
   "count": 25,
   "skills": [
     {
@@ -134,266 +134,266 @@
       "name": "find-skills",
       "source": "vercel-labs/skills",
       "skillId": "find-skills",
-      "installs": 4910630
+      "installs": 4916876
     },
     {
       "id": "vercel-labs/agent-browser/agent-browser",
       "name": "agent-browser",
       "source": "vercel-labs/agent-browser",
       "skillId": "agent-browser",
-      "installs": 2233727
+      "installs": 2240651
     },
     {
       "id": "mattpocock/skills/grill-me",
       "name": "grill-me",
       "source": "mattpocock/skills",
       "skillId": "grill-me",
-      "installs": 1758149
+      "installs": 1763384
     },
     {
       "id": "mattpocock/skills/grill-with-docs",
       "name": "grill-with-docs",
       "source": "mattpocock/skills",
       "skillId": "grill-with-docs",
-      "installs": 1488785
+      "installs": 1492614
     },
     {
       "id": "mattpocock/skills/improve-codebase-architecture",
       "name": "improve-codebase-architecture",
       "source": "mattpocock/skills",
       "skillId": "improve-codebase-architecture",
-      "installs": 1411142
+      "installs": 1414195
     },
     {
       "id": "mattpocock/skills/tdd",
       "name": "tdd",
       "source": "mattpocock/skills",
       "skillId": "tdd",
-      "installs": 1390746
+      "installs": 1392170
     },
     {
       "id": "anthropics/skills/frontend-design",
       "name": "frontend-design",
       "source": "anthropics/skills",
       "skillId": "frontend-design",
-      "installs": 1289663
+      "installs": 1294184
     },
     {
       "id": "mattpocock/skills/handoff",
       "name": "handoff",
       "source": "mattpocock/skills",
       "skillId": "handoff",
-      "installs": 1280320
+      "installs": 1283699
     },
     {
       "id": "mattpocock/skills/prototype",
       "name": "prototype",
       "source": "mattpocock/skills",
       "skillId": "prototype",
-      "installs": 1221505
+      "installs": 1223006
     },
     {
       "id": "mattpocock/skills/triage",
       "name": "triage",
       "source": "mattpocock/skills",
       "skillId": "triage",
-      "installs": 1202583
+      "installs": 1203735
     },
     {
       "id": "mattpocock/skills/codebase-design",
       "name": "codebase-design",
       "source": "mattpocock/skills",
       "skillId": "codebase-design",
-      "installs": 1103696
+      "installs": 1107195
     },
     {
       "id": "mattpocock/skills/code-review",
       "name": "code-review",
       "source": "mattpocock/skills",
       "skillId": "code-review",
-      "installs": 1041897
+      "installs": 1045028
     },
     {
       "id": "open.feishu.cn/lark-base",
       "name": "lark-base",
       "source": "open.feishu.cn",
       "skillId": "lark-base",
-      "installs": 1019697
+      "installs": 1023954
     },
     {
       "id": "open.feishu.cn/lark-contact",
       "name": "lark-contact",
       "source": "open.feishu.cn",
       "skillId": "lark-contact",
-      "installs": 1016675
+      "installs": 1020912
     },
     {
       "id": "open.feishu.cn/lark-event",
       "name": "lark-event",
       "source": "open.feishu.cn",
       "skillId": "lark-event",
-      "installs": 1016014
-    },
-    {
-      "id": "vercel-labs/agent-skills/web-design-guidelines",
-      "name": "web-design-guidelines",
-      "source": "vercel-labs/agent-skills",
-      "skillId": "web-design-guidelines",
-      "installs": 1015815
+      "installs": 1020250
     },
     {
       "id": "open.feishu.cn/lark-skill-maker",
       "name": "lark-skill-maker",
       "source": "open.feishu.cn",
       "skillId": "lark-skill-maker",
-      "installs": 1015217
+      "installs": 1019451
+    },
+    {
+      "id": "vercel-labs/agent-skills/web-design-guidelines",
+      "name": "web-design-guidelines",
+      "source": "vercel-labs/agent-skills",
+      "skillId": "web-design-guidelines",
+      "installs": 1017734
     },
     {
       "id": "vercel-labs/agent-skills/vercel-react-best-practices",
       "name": "vercel-react-best-practices",
       "source": "vercel-labs/agent-skills",
       "skillId": "vercel-react-best-practices",
-      "installs": 1015168
+      "installs": 1016521
     },
     {
       "id": "heygen-com/hyperframes/hyperframes-animation",
       "name": "hyperframes-animation",
       "source": "heygen-com/hyperframes",
       "skillId": "hyperframes-animation",
-      "installs": 1006194
+      "installs": 1006209
     },
     {
       "id": "microsoft/azure-skills/microsoft-foundry",
       "name": "microsoft-foundry",
       "source": "microsoft/azure-skills",
       "skillId": "microsoft-foundry",
-      "installs": 950005
-    },
-    {
-      "id": "mattpocock/skills/wayfinder",
-      "name": "wayfinder",
-      "source": "mattpocock/skills",
-      "skillId": "wayfinder",
-      "installs": 941890
+      "installs": 952765
     },
     {
       "id": "microsoft/azure-skills/azure-diagnostics",
       "name": "azure-diagnostics",
       "source": "microsoft/azure-skills",
       "skillId": "azure-diagnostics",
-      "installs": 941313
+      "installs": 943635
     },
     {
-      "id": "mattpocock/skills/research",
-      "name": "research",
+      "id": "mattpocock/skills/wayfinder",
+      "name": "wayfinder",
       "source": "mattpocock/skills",
-      "skillId": "research",
-      "installs": 940621
+      "skillId": "wayfinder",
+      "installs": 943351
     },
     {
       "id": "microsoft/azure-skills/azure-prepare",
       "name": "azure-prepare",
       "source": "microsoft/azure-skills",
       "skillId": "azure-prepare",
-      "installs": 940381
+      "installs": 942658
     },
     {
       "id": "microsoft/azure-skills/azure-ai",
       "name": "azure-ai",
       "source": "microsoft/azure-skills",
       "skillId": "azure-ai",
-      "installs": 939777
+      "installs": 942060
+    },
+    {
+      "id": "mattpocock/skills/research",
+      "name": "research",
+      "source": "mattpocock/skills",
+      "skillId": "research",
+      "installs": 941877
     },
     {
       "id": "microsoft/azure-skills/azure-deploy",
       "name": "azure-deploy",
       "source": "microsoft/azure-skills",
       "skillId": "azure-deploy",
-      "installs": 939327
+      "installs": 941648
     },
     {
       "id": "microsoft/azure-skills/azure-validate",
       "name": "azure-validate",
       "source": "microsoft/azure-skills",
       "skillId": "azure-validate",
-      "installs": 939101
+      "installs": 941301
     },
     {
       "id": "microsoft/azure-skills/azure-storage",
       "name": "azure-storage",
       "source": "microsoft/azure-skills",
       "skillId": "azure-storage",
-      "installs": 938224
+      "installs": 940469
     },
     {
       "id": "microsoft/azure-skills/azure-compliance",
       "name": "azure-compliance",
       "source": "microsoft/azure-skills",
       "skillId": "azure-compliance",
-      "installs": 937760
+      "installs": 940036
     },
     {
       "id": "microsoft/azure-skills/azure-resource-lookup",
       "name": "azure-resource-lookup",
       "source": "microsoft/azure-skills",
       "skillId": "azure-resource-lookup",
-      "installs": 937463
-    },
-    {
-      "id": "microsoft/azure-skills/azure-kusto",
-      "name": "azure-kusto",
-      "source": "microsoft/azure-skills",
-      "skillId": "azure-kusto",
-      "installs": 937168
+      "installs": 939739
     },
     {
       "id": "microsoft/azure-skills/entra-app-registration",
       "name": "entra-app-registration",
       "source": "microsoft/azure-skills",
       "skillId": "entra-app-registration",
-      "installs": 937145
+      "installs": 939621
+    },
+    {
+      "id": "microsoft/azure-skills/azure-kusto",
+      "name": "azure-kusto",
+      "source": "microsoft/azure-skills",
+      "skillId": "azure-kusto",
+      "installs": 939412
     },
     {
       "id": "microsoft/azure-skills/azure-aigateway",
       "name": "azure-aigateway",
       "source": "microsoft/azure-skills",
       "skillId": "azure-aigateway",
-      "installs": 936694
-    },
-    {
-      "id": "heygen-com/hyperframes/hyperframes-core",
-      "name": "hyperframes-core",
-      "source": "heygen-com/hyperframes",
-      "skillId": "hyperframes-core",
-      "installs": 931859
+      "installs": 938970
     },
     {
       "id": "leonxlnx/taste-skill/design-taste-frontend",
       "name": "design-taste-frontend",
       "source": "leonxlnx/taste-skill",
       "skillId": "design-taste-frontend",
-      "installs": 929076
-    },
-    {
-      "id": "microsoft/azure-skills/azure-messaging",
-      "name": "azure-messaging",
-      "source": "microsoft/azure-skills",
-      "skillId": "azure-messaging",
-      "installs": 928426
+      "installs": 931993
     },
     {
       "id": "open.feishu.cn/lark-apps",
       "name": "lark-apps",
       "source": "open.feishu.cn",
       "skillId": "lark-apps",
-      "installs": 927731
+      "installs": 931972
+    },
+    {
+      "id": "heygen-com/hyperframes/hyperframes-core",
+      "name": "hyperframes-core",
+      "source": "heygen-com/hyperframes",
+      "skillId": "hyperframes-core",
+      "installs": 931872
+    },
+    {
+      "id": "microsoft/azure-skills/azure-messaging",
+      "name": "azure-messaging",
+      "source": "microsoft/azure-skills",
+      "skillId": "azure-messaging",
+      "installs": 930670
     },
     {
       "id": "heygen-com/hyperframes/hyperframes-creative",
       "name": "hyperframes-creative",
       "source": "heygen-com/hyperframes",
       "skillId": "hyperframes-creative",
-      "installs": 917908
+      "installs": 917921
     },
     {
       "id": "open.feishu.cn/lark-vc-agent",
@@ -407,252 +407,252 @@
       "name": "azure-compute",
       "source": "microsoft/azure-skills",
       "skillId": "azure-compute",
-      "installs": 893185
+      "installs": 895462
     },
     {
       "id": "microsoft/azure-skills/azure-cloud-migrate",
       "name": "azure-cloud-migrate",
       "source": "microsoft/azure-skills",
       "skillId": "azure-cloud-migrate",
-      "installs": 885946
+      "installs": 888222
     },
     {
       "id": "microsoft/azure-skills/azure-quotas",
       "name": "azure-quotas",
       "source": "microsoft/azure-skills",
       "skillId": "azure-quotas",
-      "installs": 841730
+      "installs": 844006
     },
     {
       "id": "microsoft/azure-skills/azure-enterprise-infra-planner",
       "name": "azure-enterprise-infra-planner",
       "source": "microsoft/azure-skills",
       "skillId": "azure-enterprise-infra-planner",
-      "installs": 811529
+      "installs": 813849
     },
     {
       "id": "microsoft/azure-skills/azure-kubernetes",
       "name": "azure-kubernetes",
       "source": "microsoft/azure-skills",
       "skillId": "azure-kubernetes",
-      "installs": 805977
+      "installs": 808221
     },
     {
       "id": "mattpocock/skills/wizard",
       "name": "wizard",
       "source": "mattpocock/skills",
       "skillId": "wizard",
-      "installs": 751705
+      "installs": 753004
     },
     {
       "id": "microsoft/azure-skills/airunway-aks-setup",
       "name": "airunway-aks-setup",
       "source": "microsoft/azure-skills",
       "skillId": "airunway-aks-setup",
-      "installs": 731299
+      "installs": 733366
     },
     {
       "id": "mattpocock/skills/writing-for-agents",
       "name": "writing-for-agents",
       "source": "mattpocock/skills",
       "skillId": "writing-for-agents",
-      "installs": 696376
+      "installs": 697917
     },
     {
       "id": "microsoft/azure-skills/azure-reliability",
       "name": "azure-reliability",
       "source": "microsoft/azure-skills",
       "skillId": "azure-reliability",
-      "installs": 670488
+      "installs": 672764
     },
     {
       "id": "google/agents-cli/google-agents-cli-adk-code",
       "name": "google-agents-cli-adk-code",
       "source": "google/agents-cli",
       "skillId": "google-agents-cli-adk-code",
-      "installs": 657432
+      "installs": 660655
     },
     {
       "id": "google/agents-cli/google-agents-cli-deploy",
       "name": "google-agents-cli-deploy",
       "source": "google/agents-cli",
       "skillId": "google-agents-cli-deploy",
-      "installs": 656391
+      "installs": 659613
     },
     {
       "id": "google/agents-cli/google-agents-cli-publish",
       "name": "google-agents-cli-publish",
       "source": "google/agents-cli",
       "skillId": "google-agents-cli-publish",
-      "installs": 656226
+      "installs": 659456
     },
     {
       "id": "google/agents-cli/google-agents-cli-workflow",
       "name": "google-agents-cli-workflow",
       "source": "google/agents-cli",
       "skillId": "google-agents-cli-workflow",
-      "installs": 654227
+      "installs": 657419
     },
     {
       "id": "google/agents-cli/google-agents-cli-eval",
       "name": "google-agents-cli-eval",
       "source": "google/agents-cli",
       "skillId": "google-agents-cli-eval",
-      "installs": 654196
+      "installs": 657389
     },
     {
       "id": "google/agents-cli/google-agents-cli-scaffold",
       "name": "google-agents-cli-scaffold",
       "source": "google/agents-cli",
       "skillId": "google-agents-cli-scaffold",
-      "installs": 654046
+      "installs": 657238
     },
     {
       "id": "google/agents-cli/google-agents-cli-observability",
       "name": "google-agents-cli-observability",
       "source": "google/agents-cli",
       "skillId": "google-agents-cli-observability",
-      "installs": 654010
+      "installs": 657202
     },
     {
       "id": "mattpocock/skills/git-guardrails-claude-code",
       "name": "git-guardrails-claude-code",
       "source": "mattpocock/skills",
       "skillId": "git-guardrails-claude-code",
-      "installs": 645647
+      "installs": 647592
     },
     {
       "id": "mattpocock/skills/migrate-to-shoehorn",
       "name": "migrate-to-shoehorn",
       "source": "mattpocock/skills",
       "skillId": "migrate-to-shoehorn",
-      "installs": 619132
+      "installs": 621068
     },
     {
       "id": "mattpocock/skills/setup-pre-commit",
       "name": "setup-pre-commit",
       "source": "mattpocock/skills",
       "skillId": "setup-pre-commit",
-      "installs": 618317
+      "installs": 618327
     },
     {
       "id": "heygen-com/hyperframes/figma",
       "name": "figma",
       "source": "heygen-com/hyperframes",
       "skillId": "figma",
-      "installs": 601258
+      "installs": 604872
     },
     {
       "id": "mattpocock/skills/claude-handoff",
       "name": "claude-handoff",
       "source": "mattpocock/skills",
       "skillId": "claude-handoff",
-      "installs": 566908
+      "installs": 568706
     },
     {
       "id": "emilkowalski/skills/emil-design-eng",
       "name": "emil-design-eng",
       "source": "emilkowalski/skills",
       "skillId": "emil-design-eng",
-      "installs": 558405
+      "installs": 560968
     },
     {
       "id": "mattpocock/skills/resolving-merge-conflicts",
       "name": "resolving-merge-conflicts",
       "source": "mattpocock/skills",
       "skillId": "resolving-merge-conflicts",
-      "installs": 551391
+      "installs": 551393
     },
     {
       "id": "nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max",
       "name": "ui-ux-pro-max",
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
       "skillId": "ui-ux-pro-max",
-      "installs": 530826
+      "installs": 531681
     },
     {
       "id": "supabase/agent-skills/supabase-postgres-best-practices",
       "name": "supabase-postgres-best-practices",
       "source": "supabase/agent-skills",
       "skillId": "supabase-postgres-best-practices",
-      "installs": 529457
+      "installs": 529961
     },
     {
       "id": "microsoft/azure-skills/azure-app-onboard",
       "name": "azure-app-onboard",
       "source": "microsoft/azure-skills",
       "skillId": "azure-app-onboard",
-      "installs": 525259
+      "installs": 527535
     },
     {
       "id": "microsoft/azure-skills/azure-app-onboard-prereq",
       "name": "azure-app-onboard-prereq",
       "source": "microsoft/azure-skills",
       "skillId": "azure-app-onboard-prereq",
-      "installs": 525048
+      "installs": 527324
     },
     {
       "id": "vercel-labs/agent-skills/vercel-composition-patterns",
       "name": "vercel-composition-patterns",
       "source": "vercel-labs/agent-skills",
       "skillId": "vercel-composition-patterns",
-      "installs": 522951
+      "installs": 523654
     },
     {
       "id": "heygen-com/hyperframes/faceless-explainer",
       "name": "faceless-explainer",
       "source": "heygen-com/hyperframes",
       "skillId": "faceless-explainer",
-      "installs": 522844
+      "installs": 522858
     },
     {
       "id": "larksuite/cli/lark-event",
       "name": "lark-event",
       "source": "larksuite/cli",
       "skillId": "lark-event",
-      "installs": 514902
+      "installs": 516978
     },
     {
       "id": "larksuite/cli/lark-contact",
       "name": "lark-contact",
       "source": "larksuite/cli",
       "skillId": "lark-contact",
-      "installs": 514676
+      "installs": 516754
     },
     {
       "id": "larksuite/cli/lark-skill-maker",
       "name": "lark-skill-maker",
       "source": "larksuite/cli",
       "skillId": "lark-skill-maker",
-      "installs": 512576
+      "installs": 514463
     },
     {
       "id": "mattpocock/skills/setup-ts-deep-modules",
       "name": "setup-ts-deep-modules",
       "source": "mattpocock/skills",
       "skillId": "setup-ts-deep-modules",
-      "installs": 511744
+      "installs": 512522
     },
     {
       "id": "pbakaus/impeccable/impeccable",
       "name": "impeccable",
       "source": "pbakaus/impeccable",
       "skillId": "impeccable",
-      "installs": 507411
+      "installs": 509732
     },
     {
       "id": "prisma/skills/prisma-client-api",
       "name": "prisma-client-api",
       "source": "prisma/skills",
       "skillId": "prisma-client-api",
-      "installs": 495981
+      "installs": 497598
     },
     {
       "id": "prisma/skills/prisma-database-setup",
       "name": "prisma-database-setup",
       "source": "prisma/skills",
       "skillId": "prisma-database-setup",
-      "installs": 492718
+      "installs": 494323
     },
     {
       "id": "microsoft/azure-skills/python-appservice-deploy",
@@ -666,175 +666,175 @@
       "name": "prisma-postgres-setup",
       "source": "prisma/skills",
       "skillId": "prisma-postgres-setup",
-      "installs": 479025
+      "installs": 480624
     },
     {
       "id": "prisma/skills/prisma-driver-adapter-implementation",
       "name": "prisma-driver-adapter-implementation",
       "source": "prisma/skills",
       "skillId": "prisma-driver-adapter-implementation",
-      "installs": 478851
+      "installs": 480448
     },
     {
       "id": "prisma/skills/prisma-compute",
       "name": "prisma-compute",
       "source": "prisma/skills",
       "skillId": "prisma-compute",
-      "installs": 473707
-    },
-    {
-      "id": "shadcn-ui/ui/shadcn",
-      "name": "shadcn",
-      "source": "shadcn-ui/ui",
-      "skillId": "shadcn",
-      "installs": 470668
+      "installs": 475304
     },
     {
       "id": "juliusbrussee/caveman/caveman-review",
       "name": "caveman-review",
       "source": "juliusbrussee/caveman",
       "skillId": "caveman-review",
-      "installs": 470405
+      "installs": 471223
+    },
+    {
+      "id": "shadcn-ui/ui/shadcn",
+      "name": "shadcn",
+      "source": "shadcn-ui/ui",
+      "skillId": "shadcn",
+      "installs": 471218
     },
     {
       "id": "leonxlnx/taste-skill/high-end-visual-design",
       "name": "high-end-visual-design",
       "source": "leonxlnx/taste-skill",
       "skillId": "high-end-visual-design",
-      "installs": 458989
+      "installs": 458997
     },
     {
       "id": "leonxlnx/taste-skill/redesign-existing-projects",
       "name": "redesign-existing-projects",
       "source": "leonxlnx/taste-skill",
       "skillId": "redesign-existing-projects",
-      "installs": 458883
+      "installs": 458889
     },
     {
       "id": "heygen-com/hyperframes/pr-to-video",
       "name": "pr-to-video",
       "source": "heygen-com/hyperframes",
       "skillId": "pr-to-video",
-      "installs": 450017
+      "installs": 450026
     },
     {
       "id": "leonxlnx/taste-skill/minimalist-ui",
       "name": "minimalist-ui",
       "source": "leonxlnx/taste-skill",
       "skillId": "minimalist-ui",
-      "installs": 425251
+      "installs": 425258
     },
     {
       "id": "microsoft/azure-skills/discover-azure-skills",
       "name": "discover-azure-skills",
       "source": "microsoft/azure-skills",
       "skillId": "discover-azure-skills",
-      "installs": 416161
+      "installs": 418640
     },
     {
       "id": "heygen-com/hyperframes/talking-head-recut",
       "name": "talking-head-recut",
       "source": "heygen-com/hyperframes",
       "skillId": "talking-head-recut",
-      "installs": 408718
-    },
-    {
-      "id": "leonxlnx/taste-skill/full-output-enforcement",
-      "name": "full-output-enforcement",
-      "source": "leonxlnx/taste-skill",
-      "skillId": "full-output-enforcement",
-      "installs": 401167
+      "installs": 408726
     },
     {
       "id": "emilkowalski/skills/review-animations",
       "name": "review-animations",
       "source": "emilkowalski/skills",
       "skillId": "review-animations",
-      "installs": 401084
+      "installs": 401956
     },
     {
-      "id": "leonxlnx/taste-skill/gpt-taste",
-      "name": "gpt-taste",
+      "id": "leonxlnx/taste-skill/full-output-enforcement",
+      "name": "full-output-enforcement",
       "source": "leonxlnx/taste-skill",
-      "skillId": "gpt-taste",
-      "installs": 399628
+      "skillId": "full-output-enforcement",
+      "installs": 401173
     },
     {
       "id": "emilkowalski/skills/apple-design",
       "name": "apple-design",
       "source": "emilkowalski/skills",
       "skillId": "apple-design",
-      "installs": 398152
+      "installs": 400358
+    },
+    {
+      "id": "leonxlnx/taste-skill/gpt-taste",
+      "name": "gpt-taste",
+      "source": "leonxlnx/taste-skill",
+      "skillId": "gpt-taste",
+      "installs": 399634
     },
     {
       "id": "supabase/agent-skills/supabase",
       "name": "supabase",
       "source": "supabase/agent-skills",
       "skillId": "supabase",
-      "installs": 397997
+      "installs": 398349
     },
     {
       "id": "leonxlnx/taste-skill/industrial-brutalist-ui",
       "name": "industrial-brutalist-ui",
       "source": "leonxlnx/taste-skill",
       "skillId": "industrial-brutalist-ui",
-      "installs": 397025
+      "installs": 397031
     },
     {
       "id": "leonxlnx/taste-skill/stitch-design-taste",
       "name": "stitch-design-taste",
       "source": "leonxlnx/taste-skill",
       "skillId": "stitch-design-taste",
-      "installs": 394978
+      "installs": 394983
     },
     {
       "id": "leonxlnx/taste-skill/brandkit",
       "name": "brandkit",
       "source": "leonxlnx/taste-skill",
       "skillId": "brandkit",
-      "installs": 390881
+      "installs": 390889
     },
     {
       "id": "leonxlnx/taste-skill/image-to-code",
       "name": "image-to-code",
       "source": "leonxlnx/taste-skill",
       "skillId": "image-to-code",
-      "installs": 386051
+      "installs": 386057
     },
     {
       "id": "leonxlnx/taste-skill/imagegen-frontend-web",
       "name": "imagegen-frontend-web",
       "source": "leonxlnx/taste-skill",
       "skillId": "imagegen-frontend-web",
-      "installs": 380219
+      "installs": 380226
     },
     {
       "id": "leonxlnx/taste-skill/imagegen-frontend-mobile",
       "name": "imagegen-frontend-mobile",
       "source": "leonxlnx/taste-skill",
       "skillId": "imagegen-frontend-mobile",
-      "installs": 373870
+      "installs": 373877
     },
     {
       "id": "emilkowalski/skills/animation-vocabulary",
       "name": "animation-vocabulary",
       "source": "emilkowalski/skills",
       "skillId": "animation-vocabulary",
-      "installs": 368795
+      "installs": 370552
     },
     {
       "id": "larksuite/cli/lark-vc-agent",
       "name": "lark-vc-agent",
       "source": "larksuite/cli",
       "skillId": "lark-vc-agent",
-      "installs": 366987
+      "installs": 366993
     },
     {
       "id": "larksuite/cli/lark-apps",
       "name": "lark-apps",
       "source": "larksuite/cli",
       "skillId": "lark-apps",
-      "installs": 364058
+      "installs": 366135
     },
     {
       "id": "microsoft/azure-skills/azure-cost",
@@ -848,7 +848,7 @@
       "name": "improve-animations",
       "source": "emilkowalski/skills",
       "skillId": "improve-animations",
-      "installs": 360735
+      "installs": 362590
     },
     {
       "id": "microsoft/azure-skills/azure-hosted-copilot-sdk",
@@ -862,175 +862,175 @@
       "name": "neon-postgres",
       "source": "neondatabase/agent-skills",
       "skillId": "neon-postgres",
-      "installs": 342020
+      "installs": 342996
     },
     {
       "id": "emilkowalski/skills/find-animation-opportunities",
       "name": "find-animation-opportunities",
       "source": "emilkowalski/skills",
       "skillId": "find-animation-opportunities",
-      "installs": 339261
+      "installs": 341127
     },
     {
       "id": "leonxlnx/taste-skill/design-taste-frontend-v1",
       "name": "design-taste-frontend-v1",
       "source": "leonxlnx/taste-skill",
       "skillId": "design-taste-frontend-v1",
-      "installs": 330451
+      "installs": 330458
     },
     {
       "id": "vercel-labs/agent-skills/vercel-react-native-skills",
       "name": "vercel-react-native-skills",
       "source": "vercel-labs/agent-skills",
       "skillId": "vercel-react-native-skills",
-      "installs": 321326
+      "installs": 321829
     },
     {
       "id": "obra/superpowers/requesting-code-review",
       "name": "requesting-code-review",
       "source": "obra/superpowers",
       "skillId": "requesting-code-review",
-      "installs": 320855
+      "installs": 321182
     },
     {
       "id": "emilkowalski/skills/animate",
       "name": "animate",
       "source": "emilkowalski/skills",
       "skillId": "animate",
-      "installs": 315765
+      "installs": 317970
     },
     {
       "id": "emilkowalski/skills/pick-ui-library",
       "name": "pick-ui-library",
       "source": "emilkowalski/skills",
       "skillId": "pick-ui-library",
-      "installs": 311300
+      "installs": 311985
     },
     {
       "id": "emilkowalski/skills/prototype",
       "name": "prototype",
       "source": "emilkowalski/skills",
       "skillId": "prototype",
-      "installs": 298834
+      "installs": 299626
     },
     {
       "id": "neondatabase/agent-skills/neon",
       "name": "neon",
       "source": "neondatabase/agent-skills",
       "skillId": "neon",
-      "installs": 294498
+      "installs": 295420
     },
     {
       "id": "coreyhaines31/marketingskills/seo-audit",
       "name": "seo-audit",
       "source": "coreyhaines31/marketingskills",
       "skillId": "seo-audit",
-      "installs": 294260
+      "installs": 294640
     },
     {
       "id": "obra/superpowers/receiving-code-review",
       "name": "receiving-code-review",
       "source": "obra/superpowers",
       "skillId": "receiving-code-review",
-      "installs": 277460
+      "installs": 277830
     },
     {
       "id": "obra/superpowers/dispatching-parallel-agents",
       "name": "dispatching-parallel-agents",
       "source": "obra/superpowers",
       "skillId": "dispatching-parallel-agents",
-      "installs": 272119
+      "installs": 272865
     },
     {
       "id": "obra/superpowers/writing-skills",
       "name": "writing-skills",
       "source": "obra/superpowers",
       "skillId": "writing-skills",
-      "installs": 271709
+      "installs": 272046
     },
     {
       "id": "obra/superpowers/using-git-worktrees",
       "name": "using-git-worktrees",
       "source": "obra/superpowers",
       "skillId": "using-git-worktrees",
-      "installs": 271379
+      "installs": 271696
     },
     {
       "id": "emilkowalski/skills/ask-sonner",
       "name": "ask-sonner",
       "source": "emilkowalski/skills",
       "skillId": "ask-sonner",
-      "installs": 258952
+      "installs": 260540
     },
     {
       "id": "emilkowalski/skills/animate-expo",
       "name": "animate-expo",
       "source": "emilkowalski/skills",
       "skillId": "animate-expo",
-      "installs": 258040
+      "installs": 259828
     },
     {
       "id": "microsoft/playwright-cli/playwright-cli",
       "name": "playwright-cli",
       "source": "microsoft/playwright-cli",
       "skillId": "playwright-cli",
-      "installs": 251293
+      "installs": 251523
     },
     {
       "id": "anthropics/skills/docx",
       "name": "docx",
       "source": "anthropics/skills",
       "skillId": "docx",
-      "installs": 244328
+      "installs": 244904
     },
     {
       "id": "anthropics/skills/webapp-testing",
       "name": "webapp-testing",
       "source": "anthropics/skills",
       "skillId": "webapp-testing",
-      "installs": 241325
+      "installs": 241806
     },
     {
       "id": "vercel-labs/agent-skills/deploy-to-vercel",
       "name": "deploy-to-vercel",
       "source": "vercel-labs/agent-skills",
       "skillId": "deploy-to-vercel",
-      "installs": 237770
-    },
-    {
-      "id": "vercel-labs/agent-skills/vercel-react-view-transitions",
-      "name": "vercel-react-view-transitions",
-      "source": "vercel-labs/agent-skills",
-      "skillId": "vercel-react-view-transitions",
-      "installs": 235886
+      "installs": 238829
     },
     {
       "id": "emilkowalski/skills/write-swift",
       "name": "write-swift",
       "source": "emilkowalski/skills",
       "skillId": "write-swift",
-      "installs": 235671
+      "installs": 236495
+    },
+    {
+      "id": "vercel-labs/agent-skills/vercel-react-view-transitions",
+      "name": "vercel-react-view-transitions",
+      "source": "vercel-labs/agent-skills",
+      "skillId": "vercel-react-view-transitions",
+      "installs": 236403
     },
     {
       "id": "sentry/dev/sentry-cli",
       "name": "sentry-cli",
       "source": "sentry/dev",
       "skillId": "sentry-cli",
-      "installs": 228741
+      "installs": 229195
     },
     {
       "id": "anthropics/skills/xlsx",
       "name": "xlsx",
       "source": "anthropics/skills",
       "skillId": "xlsx",
-      "installs": 223761
+      "installs": 223968
     },
     {
       "id": "mattpocock/skills/write-a-skill",
       "name": "write-a-skill",
       "source": "mattpocock/skills",
       "skillId": "write-a-skill",
-      "installs": 219753
+      "installs": 219754
     },
     {
       "id": "mattpocock/skills/zoom-out",
@@ -1044,28 +1044,28 @@
       "name": "mobile-native",
       "source": "emilkowalski/skills",
       "skillId": "mobile-native",
-      "installs": 215098
+      "installs": 217008
     },
     {
       "id": "tt-a1i/archify/archify",
       "name": "archify",
       "source": "tt-a1i/archify",
       "skillId": "archify",
-      "installs": 209224
+      "installs": 209751
     },
     {
       "id": "mattpocock/skills/design-an-interface",
       "name": "design-an-interface",
       "source": "mattpocock/skills",
       "skillId": "design-an-interface",
-      "installs": 209104
+      "installs": 209123
     },
     {
       "id": "firebase/agent-skills/firebase-basics",
       "name": "firebase-basics",
       "source": "firebase/agent-skills",
       "skillId": "firebase-basics",
-      "installs": 202701
+      "installs": 203145
     },
     {
       "id": "mattpocock/skills/request-refactor-plan",
@@ -1079,14 +1079,14 @@
       "name": "firebase-auth-basics",
       "source": "firebase/agent-skills",
       "skillId": "firebase-auth-basics",
-      "installs": 201596
+      "installs": 202051
     },
     {
       "id": "proseify.xyz/anti-prose-slop",
       "name": "anti-prose-slop",
       "source": "proseify.xyz",
       "skillId": "anti-prose-slop",
-      "installs": 200328
+      "installs": 200334
     },
     {
       "id": "mattpocock/skills/qa",
@@ -1096,242 +1096,242 @@
       "installs": 198904
     },
     {
-      "id": "coreyhaines31/marketingskills/ai-seo",
-      "name": "ai-seo",
-      "source": "coreyhaines31/marketingskills",
-      "skillId": "ai-seo",
-      "installs": 197460
-    },
-    {
       "id": "cloudflare/skills/cloudflare",
       "name": "cloudflare",
       "source": "cloudflare/skills",
       "skillId": "cloudflare",
-      "installs": 197304
+      "installs": 198673
     },
     {
-      "id": "firebase/agent-skills/firebase-hosting-basics",
-      "name": "firebase-hosting-basics",
-      "source": "firebase/agent-skills",
-      "skillId": "firebase-hosting-basics",
-      "installs": 196507
+      "id": "coreyhaines31/marketingskills/ai-seo",
+      "name": "ai-seo",
+      "source": "coreyhaines31/marketingskills",
+      "skillId": "ai-seo",
+      "installs": 197806
     },
     {
       "id": "emilkowalski/skills/break-ui",
       "name": "break-ui",
       "source": "emilkowalski/skills",
       "skillId": "break-ui",
-      "installs": 195749
+      "installs": 197621
+    },
+    {
+      "id": "firebase/agent-skills/firebase-hosting-basics",
+      "name": "firebase-hosting-basics",
+      "source": "firebase/agent-skills",
+      "skillId": "firebase-hosting-basics",
+      "installs": 196951
     },
     {
       "id": "firebase/agent-skills/firebase-app-hosting-basics",
       "name": "firebase-app-hosting-basics",
       "source": "firebase/agent-skills",
       "skillId": "firebase-app-hosting-basics",
-      "installs": 195596
+      "installs": 196026
     },
     {
       "id": "firebase/agent-skills/firebase-data-connect",
       "name": "firebase-data-connect",
       "source": "firebase/agent-skills",
       "skillId": "firebase-data-connect",
-      "installs": 194562
+      "installs": 194989
     },
     {
       "id": "vercel-labs/agent-skills/vercel-cli-with-tokens",
       "name": "vercel-cli-with-tokens",
       "source": "vercel-labs/agent-skills",
       "skillId": "vercel-cli-with-tokens",
-      "installs": 192674
+      "installs": 193107
     },
     {
       "id": "cloudflare/skills/wrangler",
       "name": "wrangler",
       "source": "cloudflare/skills",
       "skillId": "wrangler",
-      "installs": 187221
+      "installs": 187844
     },
     {
       "id": "coreyhaines31/marketingskills/programmatic-seo",
       "name": "programmatic-seo",
       "source": "coreyhaines31/marketingskills",
       "skillId": "programmatic-seo",
-      "installs": 187050
+      "installs": 187334
     },
     {
       "id": "cloudflare/skills/workers-best-practices",
       "name": "workers-best-practices",
       "source": "cloudflare/skills",
       "skillId": "workers-best-practices",
-      "installs": 184642
+      "installs": 185268
     },
     {
       "id": "coreyhaines31/marketingskills/ad-creative",
       "name": "ad-creative",
       "source": "coreyhaines31/marketingskills",
       "skillId": "ad-creative",
-      "installs": 175314
+      "installs": 175625
     },
     {
       "id": "nutlope/hallmark/hallmark",
       "name": "hallmark",
       "source": "nutlope/hallmark",
       "skillId": "hallmark",
-      "installs": 171304
+      "installs": 172932
     },
     {
       "id": "prisma/skills/prisma-orm-setup",
       "name": "prisma-orm-setup",
       "source": "prisma/skills",
       "skillId": "prisma-orm-setup",
-      "installs": 170956
-    },
-    {
-      "id": "vercel-labs/agent-skills/vercel-optimize",
-      "name": "vercel-optimize",
-      "source": "vercel-labs/agent-skills",
-      "skillId": "vercel-optimize",
-      "installs": 170231
-    },
-    {
-      "id": "liarjsdev/liarjs-skills/playwright-stealth-verify",
-      "name": "playwright-stealth-verify",
-      "source": "liarjsdev/liarjs-skills",
-      "skillId": "playwright-stealth-verify",
-      "installs": 169005
+      "installs": 172561
     },
     {
       "id": "emilkowalski/skills/animation-performance",
       "name": "animation-performance",
       "source": "emilkowalski/skills",
       "skillId": "animation-performance",
-      "installs": 168937
+      "installs": 170841
+    },
+    {
+      "id": "vercel-labs/agent-skills/vercel-optimize",
+      "name": "vercel-optimize",
+      "source": "vercel-labs/agent-skills",
+      "skillId": "vercel-optimize",
+      "installs": 170686
     },
     {
       "id": "liarjsdev/liarjs-skills/fingerprint-ci-gate",
       "name": "fingerprint-ci-gate",
       "source": "liarjsdev/liarjs-skills",
       "skillId": "fingerprint-ci-gate",
-      "installs": 168345
+      "installs": 169788
     },
     {
       "id": "liarjsdev/liarjs-skills/fingerprint-failure-triage",
       "name": "fingerprint-failure-triage",
       "source": "liarjsdev/liarjs-skills",
       "skillId": "fingerprint-failure-triage",
-      "installs": 168268
+      "installs": 169715
+    },
+    {
+      "id": "liarjsdev/liarjs-skills/playwright-stealth-verify",
+      "name": "playwright-stealth-verify",
+      "source": "liarjsdev/liarjs-skills",
+      "skillId": "playwright-stealth-verify",
+      "installs": 169673
     },
     {
       "id": "vercel-labs/agent-skills/writing-guidelines",
       "name": "writing-guidelines",
       "source": "vercel-labs/agent-skills",
       "skillId": "writing-guidelines",
-      "installs": 167906
+      "installs": 168410
     },
     {
       "id": "firebase/agent-skills/firebase-security-rules-auditor",
       "name": "firebase-security-rules-auditor",
       "source": "firebase/agent-skills",
       "skillId": "firebase-security-rules-auditor",
-      "installs": 165775
+      "installs": 166244
     },
     {
       "id": "cloudflare/skills/durable-objects",
       "name": "durable-objects",
       "source": "cloudflare/skills",
       "skillId": "durable-objects",
-      "installs": 164727
+      "installs": 166025
     },
     {
       "id": "firebase/agent-skills/firebase-firestore",
       "name": "firebase-firestore",
       "source": "firebase/agent-skills",
       "skillId": "firebase-firestore",
-      "installs": 162265
-    },
-    {
-      "id": "juliusbrussee/caveman/safe-refactor",
-      "name": "safe-refactor",
-      "source": "juliusbrussee/caveman",
-      "skillId": "safe-refactor",
-      "installs": 161989
+      "installs": 162719
     },
     {
       "id": "anthropics/skills/mcp-builder",
       "name": "mcp-builder",
       "source": "anthropics/skills",
       "skillId": "mcp-builder",
-      "installs": 161869
+      "installs": 162384
     },
     {
-      "id": "firebase/agent-skills/firebase-ai-logic-basics",
-      "name": "firebase-ai-logic-basics",
-      "source": "firebase/agent-skills",
-      "skillId": "firebase-ai-logic-basics",
-      "installs": 161618
+      "id": "juliusbrussee/caveman/safe-refactor",
+      "name": "safe-refactor",
+      "source": "juliusbrussee/caveman",
+      "skillId": "safe-refactor",
+      "installs": 162318
     },
     {
       "id": "juliusbrussee/caveman/caveman-learn",
       "name": "caveman-learn",
       "source": "juliusbrussee/caveman",
       "skillId": "caveman-learn",
-      "installs": 161548
+      "installs": 162304
+    },
+    {
+      "id": "firebase/agent-skills/firebase-ai-logic-basics",
+      "name": "firebase-ai-logic-basics",
+      "source": "firebase/agent-skills",
+      "skillId": "firebase-ai-logic-basics",
+      "installs": 162044
     },
     {
       "id": "cloudflare/skills/agents-sdk",
       "name": "agents-sdk",
       "source": "cloudflare/skills",
       "skillId": "agents-sdk",
-      "installs": 159944
-    },
-    {
-      "id": "coreyhaines31/marketingskills/site-architecture",
-      "name": "site-architecture",
-      "source": "coreyhaines31/marketingskills",
-      "skillId": "site-architecture",
-      "installs": 159384
+      "installs": 160461
     },
     {
       "id": "anthropics/skills/canvas-design",
       "name": "canvas-design",
       "source": "anthropics/skills",
       "skillId": "canvas-design",
-      "installs": 159349
+      "installs": 160193
     },
     {
-      "id": "cloudflare/security-audit-skill/security-audit",
-      "name": "security-audit",
-      "source": "cloudflare/security-audit-skill",
-      "skillId": "security-audit",
-      "installs": 158924
+      "id": "coreyhaines31/marketingskills/site-architecture",
+      "name": "site-architecture",
+      "source": "coreyhaines31/marketingskills",
+      "skillId": "site-architecture",
+      "installs": 159677
     },
     {
       "id": "juliusbrussee/caveman/caveman-evidence-review",
       "name": "caveman-evidence-review",
       "source": "juliusbrussee/caveman",
       "skillId": "caveman-evidence-review",
-      "installs": 158919
+      "installs": 159674
+    },
+    {
+      "id": "cloudflare/security-audit-skill/security-audit",
+      "name": "security-audit",
+      "source": "cloudflare/security-audit-skill",
+      "skillId": "security-audit",
+      "installs": 159219
     },
     {
       "id": "juliusbrussee/caveman/migration",
       "name": "migration",
       "source": "juliusbrussee/caveman",
       "skillId": "migration",
-      "installs": 158071
+      "installs": 158905
     },
     {
       "id": "firebase/agent-skills/firebase-crashlytics",
       "name": "firebase-crashlytics",
       "source": "firebase/agent-skills",
       "skillId": "firebase-crashlytics",
-      "installs": 157659
+      "installs": 158094
     },
     {
       "id": "firebase/agent-skills/xcode-project-setup",
       "name": "xcode-project-setup",
       "source": "firebase/agent-skills",
       "skillId": "xcode-project-setup",
-      "installs": 156632
+      "installs": 156797
     },
     {
       "id": "microsoft/azure-skills/azure-cost-optimization",
@@ -1345,35 +1345,42 @@
       "name": "customer-research",
       "source": "coreyhaines31/marketingskills",
       "skillId": "customer-research",
-      "installs": 152292
+      "installs": 152920
     },
     {
       "id": "convex/agent-skills/convex-create-component",
       "name": "convex-create-component",
       "source": "convex/agent-skills",
       "skillId": "convex-create-component",
-      "installs": 152277
+      "installs": 152650
     },
     {
       "id": "firebase/agent-skills/firebase-remote-config-basics",
       "name": "firebase-remote-config-basics",
       "source": "firebase/agent-skills",
       "skillId": "firebase-remote-config-basics",
-      "installs": 147096
+      "installs": 147526
     },
     {
       "id": "cloudflare/skills/cloudflare-one",
       "name": "cloudflare-one",
       "source": "cloudflare/skills",
       "skillId": "cloudflare-one",
-      "installs": 145901
+      "installs": 147128
+    },
+    {
+      "id": "thinkui.xyz/thinkui",
+      "name": "thinkui",
+      "source": "thinkui.xyz",
+      "skillId": "thinkui",
+      "installs": 146513
     },
     {
       "id": "coreyhaines31/marketingskills/revops",
       "name": "revops",
       "source": "coreyhaines31/marketingskills",
       "skillId": "revops",
-      "installs": 145832
+      "installs": 146038
     },
     {
       "id": "convex/agent-skills/convex-quickstart",
@@ -1381,13 +1388,6 @@
       "source": "convex/agent-skills",
       "skillId": "convex-quickstart",
       "installs": 144286
-    },
-    {
-      "id": "thinkui.xyz/thinkui",
-      "name": "thinkui",
-      "source": "thinkui.xyz",
-      "skillId": "thinkui",
-      "installs": 143929
     },
     {
       "id": "heygen-com/hyperframes/hyperframes-media",
@@ -1401,133 +1401,133 @@
       "name": "better-auth-best-practices",
       "source": "better-auth/skills",
       "skillId": "better-auth-best-practices",
-      "installs": 138520
+      "installs": 138715
     },
     {
       "id": "coreyhaines31/marketingskills/cro",
       "name": "cro",
       "source": "coreyhaines31/marketingskills",
       "skillId": "cro",
-      "installs": 134762
+      "installs": 135552
     },
     {
       "id": "anthropics/skills/web-artifacts-builder",
       "name": "web-artifacts-builder",
       "source": "anthropics/skills",
       "skillId": "web-artifacts-builder",
-      "installs": 134689
+      "installs": 134861
     },
     {
       "id": "arvindrk/extract-design-system/extract-design-system",
       "name": "extract-design-system",
       "source": "arvindrk/extract-design-system",
       "skillId": "extract-design-system",
-      "installs": 133624
+      "installs": 133674
     },
     {
       "id": "anthropics/skills/brand-guidelines",
       "name": "brand-guidelines",
       "source": "anthropics/skills",
       "skillId": "brand-guidelines",
-      "installs": 133300
+      "installs": 133627
     },
     {
       "id": "solana-foundation/solana-dev-skill/solana-dev",
       "name": "solana-dev",
       "source": "solana-foundation/solana-dev-skill",
       "skillId": "solana-dev",
-      "installs": 131714
+      "installs": 132067
     },
     {
       "id": "coreyhaines31/marketingskills/competitor-profiling",
       "name": "competitor-profiling",
       "source": "coreyhaines31/marketingskills",
       "skillId": "competitor-profiling",
-      "installs": 130464
+      "installs": 131037
     },
     {
       "id": "convex/agent-skills/convex",
       "name": "convex",
       "source": "convex/agent-skills",
       "skillId": "convex",
-      "installs": 129676
+      "installs": 130059
     },
     {
       "id": "mastra-ai/skills/mastra",
       "name": "mastra",
       "source": "mastra-ai/skills",
       "skillId": "mastra",
-      "installs": 129211
+      "installs": 129266
     },
     {
       "id": "intellectronica/agent-skills/notion-api",
       "name": "notion-api",
       "source": "intellectronica/agent-skills",
       "skillId": "notion-api",
-      "installs": 126764
-    },
-    {
-      "id": "mcollina/skills/fastify-best-practices",
-      "name": "fastify-best-practices",
-      "source": "mcollina/skills",
-      "skillId": "fastify-best-practices",
-      "installs": 125394
-    },
-    {
-      "id": "coreyhaines31/marketingskills/product-marketing",
-      "name": "product-marketing",
-      "source": "coreyhaines31/marketingskills",
-      "skillId": "product-marketing",
-      "installs": 125068
-    },
-    {
-      "id": "spillwavesolutions/design-doc-mermaid/design-doc-mermaid",
-      "name": "design-doc-mermaid",
-      "source": "spillwavesolutions/design-doc-mermaid",
-      "skillId": "design-doc-mermaid",
-      "installs": 124764
-    },
-    {
-      "id": "currents-dev/playwright-best-practices-skill/playwright-best-practices",
-      "name": "playwright-best-practices",
-      "source": "currents-dev/playwright-best-practices-skill",
-      "skillId": "playwright-best-practices",
-      "installs": 124427
+      "installs": 127201
     },
     {
       "id": "greensock/gsap-skills/gsap-core",
       "name": "gsap-core",
       "source": "greensock/gsap-skills",
       "skillId": "gsap-core",
-      "installs": 124414
+      "installs": 125527
+    },
+    {
+      "id": "mcollina/skills/fastify-best-practices",
+      "name": "fastify-best-practices",
+      "source": "mcollina/skills",
+      "skillId": "fastify-best-practices",
+      "installs": 125430
+    },
+    {
+      "id": "coreyhaines31/marketingskills/product-marketing",
+      "name": "product-marketing",
+      "source": "coreyhaines31/marketingskills",
+      "skillId": "product-marketing",
+      "installs": 125417
+    },
+    {
+      "id": "spillwavesolutions/design-doc-mermaid/design-doc-mermaid",
+      "name": "design-doc-mermaid",
+      "source": "spillwavesolutions/design-doc-mermaid",
+      "skillId": "design-doc-mermaid",
+      "installs": 124805
+    },
+    {
+      "id": "currents-dev/playwright-best-practices-skill/playwright-best-practices",
+      "name": "playwright-best-practices",
+      "source": "currents-dev/playwright-best-practices-skill",
+      "skillId": "playwright-best-practices",
+      "installs": 124693
     },
     {
       "id": "googlechrome/modern-web-guidance/modern-web-guidance",
       "name": "modern-web-guidance",
       "source": "googlechrome/modern-web-guidance",
       "skillId": "modern-web-guidance",
-      "installs": 121832
+      "installs": 122498
     },
     {
       "id": "coreyhaines31/marketingskills/image",
       "name": "image",
       "source": "coreyhaines31/marketingskills",
       "skillId": "image",
-      "installs": 121106
+      "installs": 121645
     },
     {
       "id": "coreyhaines31/marketingskills/analytics",
       "name": "analytics",
       "source": "coreyhaines31/marketingskills",
       "skillId": "analytics",
-      "installs": 120888
+      "installs": 121520
     },
     {
       "id": "coreyhaines31/marketingskills/ads",
       "name": "ads",
       "source": "coreyhaines31/marketingskills",
       "skillId": "ads",
-      "installs": 120030
+      "installs": 120312
     }
   ]
 }
